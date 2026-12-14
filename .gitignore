@@ -1,5 +1,6 @@
 # no se publica por ahora
 index.qmd
+metodologia.qmd
 _quarto.yml
 /styles/
 referencias.bib
@@ -18,3 +19,6 @@ _site/
 _freeze/
 _tmp_*
 tmp_*
+
+/.quarto/
+**/*.quarto_ipynb
